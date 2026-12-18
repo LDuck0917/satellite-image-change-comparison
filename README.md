@@ -9,3 +9,6 @@
 ## 限制
 
 此原型採用像素差異，不含 LiteEfficientSAM-FG 深度學習模型，不能視為論文實驗結果或精確地表偵測。比較影像應為同地區、同尺寸且已對齊；光線、雲層、季節及配準誤差都可能造成誤判。
+ 
+## Android APK 
+Download: releases/app-release.apk 
